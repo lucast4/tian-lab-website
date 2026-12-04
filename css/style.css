@@ -211,6 +211,19 @@ p, li {
   color: var(--violet);
 }
 
+.join-intro {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.join-link {
+  display: block;
+}
+
+.join-link p {
+  color: var(--violet);
+}
+
 /* Plain content sections (no cards/panels) */
 
 section {
@@ -437,6 +450,23 @@ section {
 .person-edu span {
   display: inline-block;
   width: 3.5rem;
+}
+
+.alumni-list li {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  column-gap: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.alumni-list .yr {
+  display: block;
+  width: auto;
+  white-space: nowrap;
+}
+
+.alumni-list .desc {
+  min-width: 0;
 }
 
 .person-body p:last-child {
